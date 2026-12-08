@@ -1,0 +1,17 @@
+{
+  "id": "category-selection",
+  "name": "Amazon 品类五维评分自动化选品",
+  "category": "选品调研",
+  "version": "1.0.0",
+  "description": "解决Amazon品类选品依赖主观经验、集中度与壁垒难量化的问题。基于Sorftime MCP采集类目Top100产品、详情、核心词与25个月趋势，计算HHI/CR3集中度与卖家结构，按市场规模、增长潜力、竞争烈度、进入壁垒与利润空间五维打分评级。适合赛道筛选与品类立项调研。输入品类名或NodeID、站点及Top数量，产出Markdown、Excel、HTML仪表板及CSV/JSON数据。",
+  "changelog": [
+    "从飞书多维表整理并首次发布"
+  ],
+  "enabled": true,
+  "visibility": "departments",
+  "departments": [
+    "RPA"
+  ],
+  "published_by": "郭梓涵",
+  "updated_at": "2026-12-08"
+}
