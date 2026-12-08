@@ -1,0 +1,17 @@
+{
+  "id": "apollo-skill-bid-algorithm-v1",
+  "name": "Amazon SP 广告 AI 调价算法",
+  "category": "Amazon运营",
+  "version": "1.0.0",
+  "description": "解决传统按 ACoS 事后调价导致出价震荡、小样本误判及批量调价低效的问题。基于 7/14/30 天滑动窗口加权与贝叶斯收缩预测转化率，结合出价公式及上下沿、单次±15%三层护栏测算安全出价。适用于 SP 广告多投放批量控 ACoS 与方案复核场景。输入至少 30 天 Targeting 日报 CSV 与目标 ACoS，输出建议价与动作清单 CSV 及参数口径摘要 JSON。",
+  "changelog": [
+    "从飞书多维表整理并首次发布"
+  ],
+  "enabled": true,
+  "visibility": "departments",
+  "departments": [
+    "RPA"
+  ],
+  "published_by": "郭梓涵",
+  "updated_at": "2026-12-08"
+}
