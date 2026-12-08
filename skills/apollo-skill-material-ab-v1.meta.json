@@ -1,0 +1,17 @@
+{
+  "id": "apollo-skill-material-ab-v1",
+  "name": "亚马逊素材 A/B 测试排期与判定",
+  "category": "Amazon运营",
+  "version": "1.0.0",
+  "description": "解决亚马逊主图、标题等素材多轮改动后版本混乱、样本不足或受位置波动干扰而无法归因的问题。支持生成八字段排期表、估算单版本所需样本与整周测试天数，并按学习期、位置份额和样本量三道闸门判定保留、回退或待定。适用于亚马逊链接素材迭代与广告转化优化。输入日均曝光、基线与目标 CTR/CVR 及本轮实测数据，产出排期表（xlsx/csv）、样本量估算表与周报级判定卡。",
+  "changelog": [
+    "从飞书多维表整理并首次发布"
+  ],
+  "enabled": true,
+  "visibility": "departments",
+  "departments": [
+    "RPA"
+  ],
+  "published_by": "郭梓涵",
+  "updated_at": "2026-12-08"
+}
