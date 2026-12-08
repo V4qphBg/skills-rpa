@@ -1,0 +1,17 @@
+{
+  "id": "amazon-search-term-funnel-optimizer",
+  "name": "Amazon SP 广告搜索词诊断与漏斗优化器",
+  "category": "Amazon运营",
+  "version": "1.0.0",
+  "description": "解决 Amazon US 站 SP 搜索词人工复盘耗时、易误否保护词及 OEM 适配词的问题。默认通过领星 MCP 拉取搜索词与活动数据（支持本地报表降级），结合产品事实图谱与活动年龄、7天归因门禁，自动生成精准否定、词组否定复核、Exact 提权、来源隔离及调价建议。适用于单 ASIN 周/月广告巡检。输入起止日期与商品档案，产出诊断 JSON、明细及四张导入草稿 CSV。",
+  "changelog": [
+    "从飞书多维表整理并首次发布"
+  ],
+  "enabled": true,
+  "visibility": "departments",
+  "departments": [
+    "RPA"
+  ],
+  "published_by": "郭梓涵",
+  "updated_at": "2026-12-08"
+}
