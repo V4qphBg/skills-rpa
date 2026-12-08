@@ -1,0 +1,17 @@
+{
+  "id": "amazon-nav-c15",
+  "name": "C15 产品成本与广告能否一起赚钱",
+  "category": "Amazon利润分析",
+  "version": "1.0.0",
+  "description": "用于处理“产品成本与广告能否一起赚钱”这一Amazon经营问题。准备将售价、采购、物流和流量成本放入同一个模型。输入为场景要求的业务对象、已确认条件、分析期间与可用资料。按需组合领星、SIF、卖家精灵或已有证据，核对来源、日期和指标口径。交付：单位经济、采购上限、CPC/CVR敏感性与亏损条件。区分事实、推断和缺口，给出下一步与回流条件，不自动执行广告或采购改动。",
+  "changelog": [
+    "根据用户提供的MCP与Skill提问导航重建场景与证据边界，通过Codex发布。"
+  ],
+  "enabled": true,
+  "visibility": "departments",
+  "departments": [
+    "RPA"
+  ],
+  "published_by": "陈远杰",
+  "updated_at": "2026-12-08"
+}
