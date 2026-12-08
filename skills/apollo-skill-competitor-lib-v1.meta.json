@@ -1,0 +1,17 @@
+{
+  "id": "apollo-skill-competitor-lib-v1",
+  "name": "Amazon 同赛道竞品库自动构建",
+  "category": "Amazon运营",
+  "version": "1.0.0",
+  "description": "解决人工筛查亚马逊同赛道竞品耗时易漏、口径不一的问题。围绕目标 ASIN 自动抓取最细类目 BSR 榜与多词搜索结果页，去重补全商品详情后调用 TypeSafe Jev 模型做 1-10 分相关度打分、划分六类竞争关系并生成客观依据。适用于竞品库搭建、广告对标与赛道格局梳理场景。输入自家 ASIN 与核心关键词，产出含概览、全量候选及直接竞品的 Excel 竞品库表。",
+  "changelog": [
+    "从飞书多维表整理并首次发布"
+  ],
+  "enabled": true,
+  "visibility": "departments",
+  "departments": [
+    "RPA"
+  ],
+  "published_by": "郭梓涵",
+  "updated_at": "2026-12-08"
+}
