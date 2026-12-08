@@ -1,0 +1,17 @@
+{
+  "id": "search-term-intent-split",
+  "name": "Amazon 搜索词意图拆分",
+  "category": "Amazon运营",
+  "version": "1.0.0",
+  "description": "解决Amazon广告仅按零单粗暴否词导致越优化词越少、买逛流量混用出价的问题。先按客户搜索词跨活动聚合，再结合买/逛词根表与客单价双条件止损规则，将搜索词归入买意图、逛意图或待定池并识别放量与回捞机会。适用于SP搜索词周度复盘与精细化收词否词场景。输入SP搜索词报告（CSV/XLSX）及品牌词、客单价、词根配置，输出诊断摘要与带判据的投放词表、否定词表、观察表三张清单。",
+  "changelog": [
+    "从飞书多维表整理并首次发布"
+  ],
+  "enabled": true,
+  "visibility": "departments",
+  "departments": [
+    "RPA"
+  ],
+  "published_by": "郭梓涵",
+  "updated_at": "2026-12-08"
+}
