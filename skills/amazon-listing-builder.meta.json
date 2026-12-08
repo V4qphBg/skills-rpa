@@ -1,0 +1,17 @@
+{
+  "id": "amazon-listing-builder",
+  "name": "Amazon 爆款 Listing 八步打造与校验",
+  "category": "Amazon运营",
+  "version": "1.0.0",
+  "description": "解决传统Listing堆词难以被COSMO语义与Alexa/Rufus对话购物理解转化的问题。按先分析、再生成、后校验八步流程，结合卖家精灵MCP沉淀分层词库、用户问题库与证据库，生成多版双字段标题亮点、五点、A+、ST及QA并做四项校验。适合新品上线、老品合规改版与单模块优化。输入产品规格卖点、站点及竞品ASIN，产出完整Listing包、草稿对比及校验Markdown/HTML报告。",
+  "changelog": [
+    "从飞书多维表整理并首次发布"
+  ],
+  "enabled": true,
+  "visibility": "departments",
+  "departments": [
+    "RPA"
+  ],
+  "published_by": "郭梓涵",
+  "updated_at": "2026-12-08"
+}
