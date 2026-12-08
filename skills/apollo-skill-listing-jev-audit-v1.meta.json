@@ -1,0 +1,17 @@
+{
+  "id": "apollo-skill-listing-jev-audit-v1",
+  "name": "Amazon Listing 硬规则与 JEV 自动审核",
+  "category": "Amazon运营",
+  "version": "1.0.0",
+  "description": "解决Amazon新规下人工核查Listing合规与语义冗余低效、加权打分难落地的问题。采用代码判12项硬规则加JEV模型判语义分工，核查75字符上限、违禁词、五点、图片、A+及标题冗余度、属性堆砌与宣称风险，并标注CDQ覆盖范围。适用于新规体检与批量筛查整改ASIN。输入ASIN（自动抓前台）或本地JSON，输出控制台报告与JSON结果，含红线、该改、不用管三张清单及合规分级。",
+  "changelog": [
+    "从飞书多维表整理并首次发布"
+  ],
+  "enabled": true,
+  "visibility": "departments",
+  "departments": [
+    "RPA"
+  ],
+  "published_by": "郭梓涵",
+  "updated_at": "2026-12-08"
+}
