@@ -1,0 +1,17 @@
+{
+  "id": "apollo-skill-reddit-demand-v1",
+  "name": "Reddit 品类用户需求与痛点挖掘",
+  "category": "Amazon运营",
+  "version": "1.0.0",
+  "description": "解决仅靠竞品 Listing 与后台数据难以洞察用户真实痛点的问题。自动调用 Reddit 公开归档与零注册搜索多切面采集并去重帖子与评论，统计数据规模、社区分布、评论长尾及决策痛点等四维词频并标注样本局限。适用于跨境选品调研、差异化定位与 Listing 卖点提炼场景。输入英文品类词与目标社区列表，产出原始语料 data.json、统计数据、Markdown 报告及 5 张图表。",
+  "changelog": [
+    "从飞书多维表整理并首次发布"
+  ],
+  "enabled": true,
+  "visibility": "departments",
+  "departments": [
+    "RPA"
+  ],
+  "published_by": "郭梓涵",
+  "updated_at": "2026-12-08"
+}
