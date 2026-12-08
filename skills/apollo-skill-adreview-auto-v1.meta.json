@@ -1,0 +1,17 @@
+{
+  "id": "apollo-skill-adreview-auto-v1",
+  "name": "Amazon 广告复盘自动生成",
+  "category": "Amazon运营",
+  "version": "1.0.0",
+  "description": "解决 Amazon 广告复盘手工透视拼表、核算指标耗时低效的问题。自动汇总整体战况与活动效率，筛出可放大词、无单浪费词及观察名单，对比不同匹配方式与分时表现，并生成分档预算调整建议。适用于周度（7天）或月度（30天）PPC 复盘与预算优化场景。输入 Search Term 与 Campaign CSV 报表，产出含六大分析模块与动作建议的 Markdown 复盘报告。",
+  "changelog": [
+    "从飞书多维表整理并首次发布"
+  ],
+  "enabled": true,
+  "visibility": "departments",
+  "departments": [
+    "RPA"
+  ],
+  "published_by": "郭梓涵",
+  "updated_at": "2026-12-08"
+}
