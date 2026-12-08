@@ -1,0 +1,17 @@
+{
+  "id": "apollo-skill-related-traffic-v1",
+  "name": "Amazon Listing 关联流量体检",
+  "category": "Amazon运营",
+  "version": "1.0.0",
+  "description": "解决 Amazon 商品搜索广告趋贵、详情页推荐位流失且缺乏关联流量打法的问题。统计 FBT 等 7 个关联位占据率，排查广告抢入口、行为养关联、后台闭环三层缺口，并按场景、人群、痛点与语义四特征自检文案。适用于拓展非搜索流量、筹划 ASIN 定投或搭建配件矩阵场景。输入产品信息、标题五点及关联位与投放设置 JSON，产出含评级、缺口清单、优先级动作及竞品拦截名单的体检报告。",
+  "changelog": [
+    "从飞书多维表整理并首次发布"
+  ],
+  "enabled": true,
+  "visibility": "departments",
+  "departments": [
+    "RPA"
+  ],
+  "published_by": "郭梓涵",
+  "updated_at": "2026-12-08"
+}
