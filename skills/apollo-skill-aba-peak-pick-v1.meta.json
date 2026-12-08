@@ -1,0 +1,17 @@
+{
+  "id": "apollo-skill-aba-peak-pick-v1",
+  "name": "Amazon ABA 旺季选品与节奏分析",
+  "category": "Amazon运营",
+  "version": "1.0.0",
+  "description": "解决季节性选品仅凭经验判断品类机会与进场时机滞后的问题。利用 DuckDB 扫描多周 ABA 热搜词，经词根边界匹配、排名过滤与子类守卫将方向词聚类为产品实体，输出起量周、加速度峰与词量顶点的六维度节奏分析。适用于圣诞、万圣节、情人节等旺季选品与备货排期场景。输入多周 ABA 周报 CSV 与规则包，产出含产品清单及备货策略的 Markdown、Excel 与 JSON 报告。",
+  "changelog": [
+    "从飞书多维表整理并首次发布"
+  ],
+  "enabled": true,
+  "visibility": "departments",
+  "departments": [
+    "RPA"
+  ],
+  "published_by": "郭梓涵",
+  "updated_at": "2026-12-08"
+}
