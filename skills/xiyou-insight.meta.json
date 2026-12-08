@@ -1,0 +1,17 @@
+{
+  "id": "xiyou-insight",
+  "name": "西柚洞察 Amazon 竞品流量与广告分析",
+  "category": "Amazon运营",
+  "version": "1.0.0",
+  "description": "解决Amazon运营难透视竞品广告打法、难找流量缺口与难控推新节奏的问题。基于西柚洞察MCP覆盖7大场景：监控小时/日级广告效果、多ASIN对比挖流量缺口、拆解竞品流量与预算、识别新品流量阶段与异动词，以及搭建分级关键词库。适合竞品研究、广告优化、新品推广与建词库。输入场景、ASIN或关键词及站点，产出Markdown报告、data.json与HTML看板。",
+  "changelog": [
+    "从飞书多维表整理并首次发布"
+  ],
+  "enabled": true,
+  "visibility": "departments",
+  "departments": [
+    "RPA"
+  ],
+  "published_by": "郭梓涵",
+  "updated_at": "2026-12-08"
+}
