@@ -1,0 +1,17 @@
+{
+  "id": "ecom-details-image",
+  "name": "电商主图与详情页视觉创作",
+  "category": "视觉设计",
+  "version": "1.0.0",
+  "description": "解决电商套图风格漂移、角度雷同及详情页缺转化结构的问题。结合转化驱动力诊断、25 套场景模板与全套风格锁定机制，编写可执行 Prompt，并按环境通过内置 imagegen、即梦或 apiz CLI 直接出图。适用于跨境与国内电商主图、详情页、广告及社媒视觉制作。输入产品信息、用途尺寸与可选参考图，产出视觉简报、独立 Prompt 包及成套高清商品图。",
+  "changelog": [
+    "从飞书多维表整理并首次发布"
+  ],
+  "enabled": true,
+  "visibility": "departments",
+  "departments": [
+    "RPA"
+  ],
+  "published_by": "郭梓涵",
+  "updated_at": "2026-12-08"
+}
