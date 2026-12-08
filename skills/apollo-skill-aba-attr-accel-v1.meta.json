@@ -1,0 +1,17 @@
+{
+  "id": "apollo-skill-aba-attr-accel-v1",
+  "name": "ABA 属性加速度旺季预判",
+  "category": "Amazon运营",
+  "version": "1.0.0",
+  "description": "解决旺季起量、见顶与撤退时机凭经验盲猜及误把词量高点当进场信号的问题。基于 DuckDB 本地解析多周报表，自动筛选种子 ASIN、反查关联词、按词根归类产品属性并计算环比加速度，定位进场、加码与撤退三节点。适用于季节性品类选品与旺季备货节奏规划。输入多周 ABA 热搜词 CSV、品类词及属性规则 JSON，输出种子 ASIN、关联词、属性周矩阵、加速度 4 份 CSV 及分析报告。",
+  "changelog": [
+    "从飞书多维表整理并首次发布"
+  ],
+  "enabled": true,
+  "visibility": "departments",
+  "departments": [
+    "RPA"
+  ],
+  "published_by": "郭梓涵",
+  "updated_at": "2026-12-08"
+}
