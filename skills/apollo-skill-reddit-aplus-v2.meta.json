@@ -1,0 +1,17 @@
+{
+  "id": "apollo-skill-reddit-aplus-v2",
+  "name": "Reddit 调研转亚马逊 A+ 成品图合成",
+  "category": "Amazon运营",
+  "version": "1.0.0",
+  "description": "解决 Reddit 转亚马逊 A+ 图卖点失真、风格割裂及 AI 写中文崩字裁切返工问题。除五步完成问题面排序、合规定位、设计令牌与分图提示词外，新增代码按令牌合成素材图与中文文案，自动校验越界、裁切与重叠。适用于亚马逊 A+ 视觉策划与成品交付。输入 Reddit 帖评、产品事实及包装图，产出策划文档、设计令牌、5 张合成图、layout.json 与排版报告。",
+  "changelog": [
+    "从飞书多维表整理并首次发布"
+  ],
+  "enabled": true,
+  "visibility": "departments",
+  "departments": [
+    "RPA"
+  ],
+  "published_by": "郭梓涵",
+  "updated_at": "2026-12-08"
+}
