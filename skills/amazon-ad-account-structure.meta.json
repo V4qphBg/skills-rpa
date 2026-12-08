@@ -1,0 +1,17 @@
+{
+  "id": "amazon-ad-account-structure",
+  "name": "Amazon 广告账户结构三层透视",
+  "category": "Amazon运营",
+  "version": "1.0.0",
+  "description": "解决Amazon广告活动繁多时单看ACoS失效、活动命名与实际花费角色脱节的问题。基于实际花费将投放归入探索、承接、防守三层，自动完成Bulk表实体层级去重、ACoS汇总重算及命名与实际主导层交叉校验。适用于中大型账户结构复盘、预算流向诊断与漂移活动排查。输入后台投放报告或Bulk表（CSV/XLSX）及品牌词配置，输出诊断摘要、四张结构明细CSV及透视Excel。",
+  "changelog": [
+    "从飞书多维表整理并首次发布"
+  ],
+  "enabled": true,
+  "visibility": "departments",
+  "departments": [
+    "RPA"
+  ],
+  "published_by": "郭梓涵",
+  "updated_at": "2026-12-08"
+}
