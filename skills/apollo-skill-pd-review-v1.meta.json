@@ -1,0 +1,17 @@
+{
+  "id": "apollo-skill-pd-review-v1",
+  "name": "Amazon Prime Day 广告复盘",
+  "category": "Amazon运营",
+  "version": "1.0.0",
+  "description": "解决 Amazon Prime Day 大促后广告效果难以量化归因、下一轮大促投放缺乏数据依据的问题。通过对比大促期间与大促前 14 天基准期的曝光、点击、CTR、CPC、CVR、ACoS 与订单销售额变化，拆解匹配方式、分时波动及全新出单词表现。适用于 Prime Day 等大促结束后的数据复盘与投流总结场景。输入 SP 搜索词与广告活动报表，产出文字复盘报告及多维对比图表。",
+  "changelog": [
+    "从飞书多维表整理并首次发布"
+  ],
+  "enabled": true,
+  "visibility": "departments",
+  "departments": [
+    "RPA"
+  ],
+  "published_by": "郭梓涵",
+  "updated_at": "2026-12-08"
+}
