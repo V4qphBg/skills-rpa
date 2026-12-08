@@ -1,0 +1,17 @@
+{
+  "id": "apollo-skill-aba-wordlist-v1",
+  "name": "Amazon ABA 高相关关键词词库构建",
+  "category": "Amazon运营",
+  "version": "1.0.0",
+  "description": "解决亚马逊正向拓词有天花板及人工判词耗时、标准易漂移的问题。通过 DuckDB 装载多周 ABA 数据反向反查竞品 ASIN 命中词，抓取目标 Listing 作基准，调用 Jev 决策模型批量完成 1-10 分相关度打分与六类词归类。适用于新品调研、广告选词与否词排查场景。输入多周 ABA 搜索词 CSV、竞品 ASIN 清单及目标 ASIN，产出分层上色 Excel 词表与摘要。",
+  "changelog": [
+    "从飞书多维表整理并首次发布"
+  ],
+  "enabled": true,
+  "visibility": "departments",
+  "departments": [
+    "RPA"
+  ],
+  "published_by": "郭梓涵",
+  "updated_at": "2026-12-08"
+}
