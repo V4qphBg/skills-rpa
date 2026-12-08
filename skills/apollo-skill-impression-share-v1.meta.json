@@ -1,0 +1,17 @@
+{
+  "id": "apollo-skill-impression-share-v1",
+  "name": "Amazon SP 曝光份额体检分析",
+  "category": "Amazon运营",
+  "version": "1.0.0",
+  "description": "解决 Amazon 广告投放中难以判断品牌竞争位置与预算话语权错配的问题。按四层分析框架自动完成搜索词级聚合对账、反推 SP 广告曝光池、分档覆盖率体检、四原型分组及卡方检验，严守口径红线并标注证据等级。适用于 Amazon SP 广告复盘、流量结构体检与市场话语权评估场景。输入 SP 搜索词曝光份额 CSV 报表，产出词级透视表、结构化诊断报告、白底极简配图及可选飞书文档。",
+  "changelog": [
+    "从飞书多维表整理并首次发布"
+  ],
+  "enabled": true,
+  "visibility": "departments",
+  "departments": [
+    "RPA"
+  ],
+  "published_by": "郭梓涵",
+  "updated_at": "2026-12-08"
+}
