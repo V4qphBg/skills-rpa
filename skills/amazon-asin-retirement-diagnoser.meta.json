@@ -1,0 +1,17 @@
+{
+  "id": "amazon-asin-retirement-diagnoser",
+  "name": "Amazon 低效亏损 ASIN 淘汰与清仓诊断器",
+  "category": "Amazon运营",
+  "version": "1.0.0",
+  "description": "解决低效、亏损或长库龄产品难以判断是否淘汰清仓的问题。支持当前诊断与历史回溯，自动聚合领星跨店毛利、退货、Review、FBA 及本地仓库龄，结合飞书竞对表、SIF 与卖家精灵分析市场需求，按八大标准标签分级并防断货误杀。适用于产品线复盘、大促前冗余库存盘点及停产评审。输入 ASIN、站点与关联店铺名，产出1-2页审批用 Word 诊断/淘汰说明及完整审计 JSON。",
+  "changelog": [
+    "从飞书多维表整理并首次发布"
+  ],
+  "enabled": true,
+  "visibility": "departments",
+  "departments": [
+    "RPA"
+  ],
+  "published_by": "郭梓涵",
+  "updated_at": "2026-12-08"
+}
