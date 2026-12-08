@@ -1,0 +1,17 @@
+{
+  "id": "amazon-nav-s16",
+  "name": "S16 哪些词排名要抢、要守、要放弃",
+  "category": "Amazon关键词",
+  "version": "1.0.0",
+  "description": "用于处理“哪些词排名要抢、要守、要放弃”这一Amazon经营问题。具体 ASIN 已有排名，需要处理掉位或广告依赖。输入为场景要求的业务对象、已确认条件、分析期间与可用资料。按需组合领星、SIF、卖家精灵或已有证据，核对来源、日期和指标口径。交付：排名健康表、优先恢复词、稳定守位词与监测触发器。区分事实、推断和缺口，给出下一步与回流条件，不自动执行广告或采购改动。",
+  "changelog": [
+    "根据用户提供的MCP与Skill提问导航重建场景与证据边界，通过Codex发布。"
+  ],
+  "enabled": true,
+  "visibility": "departments",
+  "departments": [
+    "RPA"
+  ],
+  "published_by": "陈远杰",
+  "updated_at": "2026-12-08"
+}
