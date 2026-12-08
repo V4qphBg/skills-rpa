@@ -1,0 +1,17 @@
+{
+  "id": "amazon-nav-m01",
+  "name": "M01 类目容量与头部垄断程度",
+  "category": "Amazon选品",
+  "version": "1.0.0",
+  "description": "用于处理“类目容量与头部垄断程度”这一Amazon经营问题。判断类目是否有足够需求、是否由少数商品控制。输入为场景要求的业务对象、已确认条件、分析期间与可用资料。按需组合领星、SIF、卖家精灵或已有证据，核对来源、日期和指标口径。交付：市场规模、商品/品牌/卖家集中度与样本说明。区分事实、推断和缺口，给出下一步与回流条件，不自动执行广告或采购改动。",
+  "changelog": [
+    "根据用户提供的MCP与Skill提问导航重建场景与证据边界，通过Codex发布。"
+  ],
+  "enabled": true,
+  "visibility": "departments",
+  "departments": [
+    "RPA"
+  ],
+  "published_by": "陈远杰",
+  "updated_at": "2026-12-08"
+}
