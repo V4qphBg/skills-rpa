@@ -1,0 +1,17 @@
+{
+  "id": "amazon-multi-asin-budget-profit-allocator",
+  "name": "Amazon 多 ASIN 广告预算与利润分配",
+  "category": "Amazon运营",
+  "version": "1.0.0",
+  "description": "解决多 ASIN 广告预算难以按利润目标合理分配的问题。自动读取领星利润、订单、广告及 FBA 库存事实（可选 SIF 流量辅助），按毛利额优先与库存硬约束完成五分类（放量/维持/测试/降损/暂停）与三情景测算。适用于 US 站周/月组合预算复盘。输入周期、毛利与费率目标、预算上限及 ASIN 店铺清单，产出只读 Word 决策报告与 Excel 预算明细。",
+  "changelog": [
+    "从飞书多维表整理并首次发布"
+  ],
+  "enabled": true,
+  "visibility": "departments",
+  "departments": [
+    "RPA"
+  ],
+  "published_by": "郭梓涵",
+  "updated_at": "2026-12-08"
+}
