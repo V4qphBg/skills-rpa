@@ -1,0 +1,17 @@
+{
+  "id": "amazon-high-return-root-cause-analyzer",
+  "name": "Amazon 高退货/高退款根因分析器",
+  "category": "Amazon运营",
+  "version": "1.0.0",
+  "description": "解决 Amazon US 站商品退货或退款率偏高、原因分散且难落地的问题。自动读取领星销量退货、VOC、Review/Feedback 及 Listing 事实，通过发散—收敛推理与反证校验给出带置信度的根因，遇适配信号自动核查官方规格。适用于退货/退款率超10%诊断与日常排查。输入 ASIN（可选店铺与周期），产出业务版 Word 分析报告及脱敏 Excel 证据工作簿。",
+  "changelog": [
+    "从飞书多维表整理并首次发布"
+  ],
+  "enabled": true,
+  "visibility": "departments",
+  "departments": [
+    "RPA"
+  ],
+  "published_by": "郭梓涵",
+  "updated_at": "2026-12-08"
+}
