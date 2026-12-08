@@ -1,0 +1,17 @@
+{
+  "id": "amazon-mcp-scenario-navigator",
+  "name": "Amazon三方MCP场景总导航",
+  "category": "Amazon运营",
+  "version": "1.0.0",
+  "description": "面向需要选择Amazon分析流程的运营、开发和管理人员，将领星经营、SIF流量与卖家精灵市场研究连接为96个可检索场景。输入业务问题、ASIN、关键词、站点或项目条件，输出适用场景、所需证据、交付要求与后续复查路径。覆盖选品、竞品、广告、利润、库存、售后和开发闭环；原始HTML及结构化导航一并保留，历史路径和接口需在实际执行时核对。",
+  "changelog": [
+    "根据用户提供的MCP与Skill提问导航重建场景与证据边界，通过Codex发布。"
+  ],
+  "enabled": true,
+  "visibility": "departments",
+  "departments": [
+    "RPA"
+  ],
+  "published_by": "陈远杰",
+  "updated_at": "2026-12-08"
+}
