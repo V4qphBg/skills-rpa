@@ -1,0 +1,17 @@
+{
+  "id": "product-research",
+  "name": "Amazon Sorftime 深度选品调研",
+  "category": "选品调研",
+  "version": "1.0.0",
+  "description": "解决Amazon选品信息分散、难量化供需空白与进入风险的难题。依托Sorftime MCP采集类目Top100、关键词、趋势及竞品差评，由LLM分步执行属性标注、供需交叉分析、维度化VOC归类、壁垒评估、五维打分与产品矩阵规划。适合新手入门、蓝海发现及定向品类立项。输入品类关键词、站点与价格预算约束，产出Markdown报告、data.json及HTML可视化看板。",
+  "changelog": [
+    "从飞书多维表整理并首次发布"
+  ],
+  "enabled": true,
+  "visibility": "departments",
+  "departments": [
+    "RPA"
+  ],
+  "published_by": "郭梓涵",
+  "updated_at": "2026-12-08"
+}
