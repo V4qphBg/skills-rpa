@@ -1,0 +1,17 @@
+{
+  "id": "apollo-skill-organic-rank-v1",
+  "name": "ABA 关键词抢排名与自然单潜力评估",
+  "category": "Amazon运营",
+  "version": "1.0.0",
+  "description": "解决广告冲上排名后自然单不增长、凭标品标签或绝对份额误判抢位价值的问题。按搜索频率排名分 6 层建立同层大盘中位基线，计算前三相对点击与转化比值，通过 A/B/C/D 四档与四象限识别陷阱词并区分抢排名或仅买直出单策略。适用于投前关键词筛选与推词优先级排序。输入含前三点击及转化份额的 ABA 周报 CSV 与目标词表，输出含分层基线、相对比值、分档象限及投放动作的打分 CSV。",
+  "changelog": [
+    "从飞书多维表整理并首次发布"
+  ],
+  "enabled": true,
+  "visibility": "departments",
+  "departments": [
+    "RPA"
+  ],
+  "published_by": "郭梓涵",
+  "updated_at": "2026-12-08"
+}
