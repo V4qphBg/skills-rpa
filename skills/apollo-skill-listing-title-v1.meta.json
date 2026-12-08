@@ -1,0 +1,17 @@
+{
+  "id": "apollo-skill-listing-title-v1",
+  "name": "Amazon Listing 75字符标题优化",
+  "category": "Amazon运营",
+  "version": "1.0.0",
+  "description": "解决 Amazon 75 字符标题新规下标题超长、词根堆砌及违规风险问题。生成搜索覆盖、转化表达与差异化三版≤75 字符候选标题，校验长度、重复词、促销语与高风险宣称，并将关键词分层分配至标题、Highlights、五点与后台词。适用于新品上架或老品标题合规整改场景。输入产品类型、属性、场景、痛点及关键词 JSON，产出含三版标题、合规检查、词库分配表与 Highlights 建议的报告。",
+  "changelog": [
+    "从飞书多维表整理并首次发布"
+  ],
+  "enabled": true,
+  "visibility": "departments",
+  "departments": [
+    "RPA"
+  ],
+  "published_by": "郭梓涵",
+  "updated_at": "2026-12-08"
+}
