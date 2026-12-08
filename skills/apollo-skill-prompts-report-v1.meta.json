@@ -1,0 +1,17 @@
+{
+  "id": "apollo-skill-prompts-report-v1",
+  "name": "Amazon Prompts 提示词报告分析",
+  "category": "Amazon运营",
+  "version": "1.0.0",
+  "description": "解决按行排 ACoS 造成小样本污染及误对 AI 提示词位降价的问题。聚合至提问粒度后，依次完成体检、集中度、六类意图分层、四象限筛选与五类文本特征分析，定位曝光与销售错配并指导商品页反写，支持脱敏出图与成稿。适用于 Rufus/Alexa 广告诊断与 Listing 优化。输入 SP Prompts 报表与阈值，输出读数报告、优化名单 CSV、JSON 及 7 张图表。",
+  "changelog": [
+    "从飞书多维表整理并首次发布"
+  ],
+  "enabled": true,
+  "visibility": "departments",
+  "departments": [
+    "RPA"
+  ],
+  "published_by": "郭梓涵",
+  "updated_at": "2026-12-08"
+}
