@@ -1,0 +1,17 @@
+{
+  "id": "apollo-skill-bid-3step-v1",
+  "name": "Amazon 广告调价控 ACoS 三步法",
+  "category": "Amazon运营",
+  "version": "1.0.0",
+  "description": "解决 Amazon 广告 ACoS 超标但盲目降价引发单量下滑的问题。先校验订单规模与主力集中度以判断能否调价，再将投放分为不出单、高 ACoS 有效、核心与健康四层，优先砍无单花费、慎调低占比投放并保护核心流量。适用于单量稳定期的 PPC 控本调优。输入投放层级 CSV 报表与目标 ACoS，产出含调价准入结论、四层分析、带幅度及销量影响上限的调价清单与自查表的报告。",
+  "changelog": [
+    "从飞书多维表整理并首次发布"
+  ],
+  "enabled": true,
+  "visibility": "departments",
+  "departments": [
+    "RPA"
+  ],
+  "published_by": "郭梓涵",
+  "updated_at": "2026-12-08"
+}
