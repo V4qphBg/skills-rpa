@@ -1,0 +1,17 @@
+{
+  "id": "amazon-nav-x04",
+  "name": "X04 按真实利润筛选值得进攻的关键词",
+  "category": "Amazon关键词",
+  "version": "1.0.0",
+  "description": "用于处理“按真实利润筛选值得进攻的关键词”这一Amazon经营问题。市场机会不错，但需要判断自己能否负担推广。输入为场景要求的业务对象、已确认条件、分析期间与可用资料。按需组合领星、SIF、卖家精灵或已有证据，核对来源、日期和指标口径。交付：可承受 CPC 情景、市场推广成本对照、进攻/小测/暂缓词池。区分事实、推断和缺口，给出下一步与回流条件，不自动执行广告或采购改动。",
+  "changelog": [
+    "根据用户提供的MCP与Skill提问导航重建场景与证据边界，通过Codex发布。"
+  ],
+  "enabled": true,
+  "visibility": "departments",
+  "departments": [
+    "RPA"
+  ],
+  "published_by": "陈远杰",
+  "updated_at": "2026-12-08"
+}
