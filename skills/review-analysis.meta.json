@@ -1,0 +1,17 @@
+{
+  "id": "review-analysis",
+  "name": "Amazon 商品 Review 差评深度分析",
+  "category": "Amazon运营",
+  "version": "1.0.0",
+  "description": "解决Amazon差评零散、退货根因不清及售后回复易违规的问题。依托Sorftime MCP获取商品详情与1-3星Review，按结构组装、电子故障、设计缺陷、外观材质、描述不符与服务物流六维聚类痛点、评估严重度并追溯根源，提供供应链改良与Listing优化建议。适合在售复盘、产品迭代与竞品缺陷挖掘。输入ASIN与站点，产出Markdown报告、差评JSON及合规客服邮件模板。",
+  "changelog": [
+    "从飞书多维表整理并首次发布"
+  ],
+  "enabled": true,
+  "visibility": "departments",
+  "departments": [
+    "RPA"
+  ],
+  "published_by": "郭梓涵",
+  "updated_at": "2026-12-08"
+}
