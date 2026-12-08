@@ -1,0 +1,17 @@
+{
+  "id": "apollo-campaign-count",
+  "name": "Amazon 广告活动数量测算",
+  "category": "Amazon运营",
+  "version": "1.0.0",
+  "description": "解决Amazon新品上架或重构广告时凭手感拆活动导致预算摊薄、空壳活动过多的问题。内置目标、日预算（50美元分界）与类目词量三变量测算算法，自动区分标品、半标品与非标品，计算关键词、ASIN与自动活动开设数量及分组口径。适用于新品启动、广告重搭和小预算建仓场景。输入类目词数、词储备、ASIN数及日预算参数，输出首波活动数测算结果、预算分配参考与小预算预警（支持JSON）。",
+  "changelog": [
+    "从飞书多维表整理并首次发布"
+  ],
+  "enabled": true,
+  "visibility": "departments",
+  "departments": [
+    "RPA"
+  ],
+  "published_by": "郭梓涵",
+  "updated_at": "2026-12-08"
+}
