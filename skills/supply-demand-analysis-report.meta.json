@@ -1,0 +1,17 @@
+{
+  "id": "supply-demand-analysis-report",
+  "name": "供销联动分析",
+  "category": "Amazon供应链",
+  "version": "1.0.0",
+  "description": "判断预测偏差、库存周转与未来缺货风险，生成补货、调预测和去库存的行动候选。面向需要开展供销联动分析的人员，输入相应业务对象、站点或店铺、分析期间和已授权资料。工作流负责核对数据口径、组织分析证据与交付结果，明确事实、推断和缺口。本次保留用户原始压缩包中的全部文件及母子技能关系，依赖和输出能力以包内说明为准，课程示例不代表当前实绩。",
+  "changelog": [
+    "按用户要求上传原始业务包，保留母子Skill结构和全部文件；补充独立原理说明。"
+  ],
+  "enabled": true,
+  "visibility": "departments",
+  "departments": [
+    "RPA"
+  ],
+  "published_by": "陈远杰",
+  "updated_at": "2026-12-08"
+}
