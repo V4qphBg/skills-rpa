@@ -1,0 +1,17 @@
+{
+  "id": "apollo-skill-conversion-budget-v1",
+  "name": "Amazon 转化路径与跨渠道预算分配",
+  "category": "Amazon运营",
+  "version": "1.0.0",
+  "description": "解决末次点击归因低估上层广告价值、难以判断跨渠道接力关系与预算结构失衡的问题。从路径集中度、首触点开场、A→B 转移关系、触点分层及覆盖率对比五个维度剖析成交链路，按规则区分主力、助攻与伴随型广告并生成可执行动作。适用于多渠道广告组合复盘与 SP/SB/SD/DSP 预算规划。输入 30 天转化路径报告（xlsx/csv），输出六维诊断结论及含 7 个工作表的 Excel 分析表。",
+  "changelog": [
+    "从飞书多维表整理并首次发布"
+  ],
+  "enabled": true,
+  "visibility": "departments",
+  "departments": [
+    "RPA"
+  ],
+  "published_by": "郭梓涵",
+  "updated_at": "2026-12-08"
+}
