@@ -1,0 +1,17 @@
+{
+  "id": "apollo-skill-reddit-aplus-v1",
+  "name": "Reddit 调研转亚马逊 A+ 图片方案",
+  "category": "Amazon运营",
+  "version": "1.0.0",
+  "description": "针对 Reddit 调研易把高频词误当卖点、卖点缺依据及多图风格割裂问题，通过五步流水线完成问题面聚类、反证与合规闸门筛选、设计令牌定义、五张 A+ 图任务分配及正负面提示词生成。适用于亚马逊新品开发与老品 A+ 视觉改版策划。输入 Reddit 帖子评论 JSON 及产品事实文件，产出问题与定位报告、design_tokens.json、分图方案、提示词及逐张质检清单。",
+  "changelog": [
+    "从飞书多维表整理并首次发布"
+  ],
+  "enabled": true,
+  "visibility": "departments",
+  "departments": [
+    "RPA"
+  ],
+  "published_by": "郭梓涵",
+  "updated_at": "2026-12-08"
+}
