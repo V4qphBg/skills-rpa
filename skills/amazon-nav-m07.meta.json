@@ -1,0 +1,17 @@
+{
+  "id": "amazon-nav-m07",
+  "name": "M07 关联商品中谁是真竞品、谁是互补品",
+  "category": "Amazon竞品研究",
+  "version": "1.0.0",
+  "description": "用于处理“关联商品中谁是真竞品、谁是互补品”这一Amazon经营问题。理解商品关系与可能的商品定向入口。输入为场景要求的业务对象、已确认条件、分析期间与可用资料。按需组合领星、SIF、卖家精灵或已有证据，核对来源、日期和指标口径。交付：关联关系、替代/互补分组与核验清单。区分事实、推断和缺口，给出下一步与回流条件，不自动执行广告或采购改动。",
+  "changelog": [
+    "根据用户提供的MCP与Skill提问导航重建场景与证据边界，通过Codex发布。"
+  ],
+  "enabled": true,
+  "visibility": "departments",
+  "departments": [
+    "RPA"
+  ],
+  "published_by": "陈远杰",
+  "updated_at": "2026-12-08"
+}
