@@ -1,0 +1,17 @@
+{
+  "id": "amazon-report-diagnosis",
+  "name": "Amazon SP 报表智能诊断",
+  "category": "Amazon运营",
+  "version": "1.0.0",
+  "description": "解决数千行SP搜索词报告人工排查耗时、易被小样本比率干扰的问题。通过双口径聚合运行预算浪费、放量机会与结构问题三大类共9条判据（缺数据自动跳过），按涉及花费乘严重度排序并精选前12条高优事项。适用于周会筛表、新账户体检与客户诊断交付。输入SP搜索词报告（CSV/XLSX）及客单价、毛利率、品牌词配置，输出诊断摘要、12条带验证时点待办清单、全量命中表、观察池及汇总Excel。",
+  "changelog": [
+    "从飞书多维表整理并首次发布"
+  ],
+  "enabled": true,
+  "visibility": "departments",
+  "departments": [
+    "RPA"
+  ],
+  "published_by": "郭梓涵",
+  "updated_at": "2026-12-08"
+}
