@@ -1,0 +1,17 @@
+{
+  "id": "amazon-nav-c18",
+  "name": "C18 关键词与 Listing 信息如何承接需求",
+  "category": "Amazon内容优化",
+  "version": "1.0.0",
+  "description": "用于处理“关键词与 Listing 信息如何承接需求”这一Amazon经营问题。规格清楚后，把事实和搜索意图转成商品页面草稿。输入为场景要求的业务对象、已确认条件、分析期间与可用资料。按需组合领星、SIF、卖家精灵或已有证据，核对来源、日期和指标口径。交付：词意图分工、标题/五点/A+草稿、事实证据与实验项。区分事实、推断和缺口，给出下一步与回流条件，不自动执行广告或采购改动。",
+  "changelog": [
+    "根据用户提供的MCP与Skill提问导航重建场景与证据边界，通过Codex发布。"
+  ],
+  "enabled": true,
+  "visibility": "departments",
+  "departments": [
+    "RPA"
+  ],
+  "published_by": "陈远杰",
+  "updated_at": "2026-12-08"
+}
