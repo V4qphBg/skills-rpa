@@ -1,0 +1,17 @@
+{
+  "id": "amazon-nav-c21",
+  "name": "C21 首批上架与库存如何一起安排",
+  "category": "Amazon运营",
+  "version": "1.0.0",
+  "description": "用于处理“首批上架与库存如何一起安排”这一Amazon经营问题。从合格产品、在途库存到开售和补货的交接。输入为场景要求的业务对象、已确认条件、分析期间与可用资料。按需组合领星、SIF、卖家精灵或已有证据，核对来源、日期和指标口径。交付：上市倒排计划、库存保护、交接责任和异常替代方案。区分事实、推断和缺口，给出下一步与回流条件，不自动执行广告或采购改动。",
+  "changelog": [
+    "根据用户提供的MCP与Skill提问导航重建场景与证据边界，通过Codex发布。"
+  ],
+  "enabled": true,
+  "visibility": "departments",
+  "departments": [
+    "RPA"
+  ],
+  "published_by": "陈远杰",
+  "updated_at": "2026-12-08"
+}
