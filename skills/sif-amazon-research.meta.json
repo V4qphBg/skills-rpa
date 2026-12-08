@@ -1,0 +1,17 @@
+{
+  "id": "sif-amazon-research",
+  "name": "Sif Amazon 市场流量与广告决策调研",
+  "category": "Amazon运营",
+  "version": "1.0.0",
+  "description": "解决Amazon运营凭单指标误判、流量下跌根因不清及推新决策缺少证据链的问题。调用Sif MCP获取关键词需求与词根趋势、竞争格局、ASIN销量、自然/广告流量结构及广告活动明细，交叉验证并支持流量异常归因。适合市场验证、竞品拆解、新品推广评估及广告诊断。输入ASIN、关键词、站点与时间窗口，产出含明确决策结论、证据链、Top3优先动作、暂缓项、数据缺口与7天验证计划的报告。",
+  "changelog": [
+    "从飞书多维表整理并首次发布"
+  ],
+  "enabled": true,
+  "visibility": "departments",
+  "departments": [
+    "RPA"
+  ],
+  "published_by": "郭梓涵",
+  "updated_at": "2026-12-08"
+}
