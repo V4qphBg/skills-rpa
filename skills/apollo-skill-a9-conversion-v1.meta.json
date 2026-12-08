@@ -1,0 +1,17 @@
+{
+  "id": "apollo-skill-a9-conversion-v1",
+  "name": "Amazon A9 转化能力评估",
+  "category": "Amazon运营",
+  "version": "1.0.0",
+  "description": "解决Amazon广告出单但自然单不涨、Listing仅堆词而未承接用户搜索意图变化的问题。依据A9泛化、细化、替代、精准、补充、无关六种意图，核验15格意图覆盖矩阵、后台词配比、五点顺序、标题入口及A+四类信息。适用于Listing转化诊断与文案重构。输入品牌型号、类目词、标题、五点、后台词及A+模块JSON，输出含通过率、搜索路径图与分优先级动作清单的Markdown报告。",
+  "changelog": [
+    "从飞书多维表整理并首次发布"
+  ],
+  "enabled": true,
+  "visibility": "departments",
+  "departments": [
+    "RPA"
+  ],
+  "published_by": "郭梓涵",
+  "updated_at": "2026-12-08"
+}
