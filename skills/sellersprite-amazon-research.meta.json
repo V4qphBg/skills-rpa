@@ -1,0 +1,17 @@
+{
+  "id": "sellersprite-amazon-research",
+  "name": "卖家精灵 Amazon 全链路数据调研",
+  "category": "选品调研",
+  "version": "1.0.0",
+  "description": "解决Amazon跨模块调研繁琐、选品与运营缺乏成体系数据验证的问题。基于卖家精灵MCP v2的31个工具，集成选品、市场、竞品、关键词、流量、评论、定价、Listing与广告优化10大工作流及17套战术选品策略卡，支持ABA与Keepa分析并透出扣费。适合蓝海选品、新品立项与竞品诊断。输入ASIN、关键词、类目节点及站点，产出Markdown报告、HTML看板与原始JSON。",
+  "changelog": [
+    "从飞书多维表整理并首次发布"
+  ],
+  "enabled": true,
+  "visibility": "departments",
+  "departments": [
+    "RPA"
+  ],
+  "published_by": "郭梓涵",
+  "updated_at": "2026-12-08"
+}
